@@ -1,0 +1,14 @@
+{
+  "model": "handwrittenGen Rank 16 v3",
+  "license": "CC-BY-NC-4.0",
+  "rank": 16,
+  "trainable_parameters": 268288,
+  "gain": 0.65,
+  "site_revision": "877ff5905a1d6fe4e2097d78c97046040ee15eae",
+  "site_sha256": "3886f5f5d995d9fbdbfa64cfeacc768d022d4281a7e762c8f8e29e487d5e68a0",
+  "sha256": {
+    "best.pt": "b30ee0144c4d1f904d88710831913df4cc1f1c1defe7105e63e4039213c204d4",
+    "ref.npy": "3200b41d9f9a5c376d3b8eaa0e9c8c93b8e69eada2db1169223fb00bce6b534f",
+    "ref.txt": "1169fbca0532d2f40280ffd046003e1516e95fb26acce00d0b5cbb626289aab7"
+  }
+}

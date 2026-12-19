@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.npy binary
+*.pt binary
+*.xnote binary
+*.gif binary
+models/rank16-v3/ref.txt -text
+handwritten_gen/_scrawler/* linguist-vendored
+examples/preview.svg linguist-generated
+examples/synthetic.jsonl linguist-generated

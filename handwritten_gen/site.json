@@ -1,0 +1,22 @@
+{
+  "ckpt_ctc4/ctc_fp16.pt": [
+    19781805,
+    "95208859abf7e3890d9dfb2f5a4b7473d74f6038107031660e035e11e9cec3b3"
+  ],
+  "ckpt_dl/planner7/best.pt": [
+    13501883,
+    "696c639a721b98f51a3b5e1d110a01090514e07505d608005b597ba731978646"
+  ],
+  "ckpt_dl/u3ref/fp16/step060000_fp16.pt": [
+    51085797,
+    "3886f5f5d995d9fbdbfa64cfeacc768d022d4281a7e762c8f8e29e487d5e68a0"
+  ],
+  "ckpt_semb3_all/best.pt": [
+    7279759,
+    "5959c972791660071426a1b6ab12d0378494946e2638bf42df79723bc3b85126"
+  ],
+  "ckpt_stylecls/embed_fp16.pt": [
+    3513653,
+    "d601fea48bbbe724477910c368b4f4fd79ef75ea4e3708d4076683ede43c0a38"
+  ]
+}

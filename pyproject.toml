@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "handwrittenGen"
+version = "0.1.0"
+description = "Local Russian handwriting synthesis, LoRA fine-tuning and editable pen strokes for XNotes"
+readme = "README.md"
+license-files = ["LICENSE", "NOTICE.md", "licenses/XNotes-MIT.txt"]
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.26,<3", "torch>=2.6,<3"]
+
+[project.optional-dependencies]
+mobile = ["onnx>=1.19,<2", "onnxruntime>=1.20,<2"]
+demo = ["Pillow>=10.4"]
+
+[tool.setuptools.packages.find]
+include = ["handwritten_gen*"]
+
+[tool.setuptools.package-data]
+handwritten_gen = ["site.json", "_scrawler/LICENSE", "_scrawler/NOTICE"]
